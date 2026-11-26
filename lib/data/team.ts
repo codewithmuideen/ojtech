@@ -25,11 +25,10 @@ export const team: TeamMember[] = [
   // Board of Directors
   { name: "Tolulope Olanipekun", role: "Director", group: "board", photo: "/tolulope.jpg" },
   { name: "Babatunde Amoo", role: "Director", group: "board", photo: "/babatunde.jpg" },
-  { name: "Okunade Charles", role: "Director", focus: "AI & Machine Learning", group: "board", photo: "/charles.jpg" },
-  { name: "Semiu Oyetunji", role: "Director", focus: "Cybersecurity", group: "board", photo: "/semiu.jpg" },
+  { name: "Okunade Charles", role: "Director", group: "board", photo: "/charles.jpg" },
+  { name: "Semiu Oyetunji", role: "Director", group: "board", photo: "/semiu.jpg" },
 
   // Team
-  { name: "Eliana Tofunmi", role: "Ambassador", group: "team", photo: "/jesutofunmi.jpg" },
   { name: "Mark Oladele", role: "Project Manager", group: "team", photo: "/malea.jpg" },
   { name: "Sharafana Eich", role: "Mobile Developer", group: "team", photo: "/malee.jpg" },
   { name: "Bamigboye Rose", role: "Frontend Developer", group: "team", photo: "/rose.jpg" },
