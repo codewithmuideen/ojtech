@@ -5,8 +5,9 @@ import { HomeHero } from "@/components/home/HomeHero";
 import { CapabilitiesGrid } from "@/components/home/CapabilitiesGrid";
 import { FeatureSplit } from "@/components/home/FeatureSplit";
 import { AcademySection } from "@/components/home/AcademySection";
-import { FounderSection } from "@/components/home/FounderSection";
 import { LocalPresence } from "@/components/home/LocalPresence";
+import { ClientsStrip } from "@/components/home/ClientsStrip";
+import { TrustBand } from "@/components/home/TrustBand";
 import { TechStackMarquee } from "@/components/sections/TechStackMarquee";
 import { IndustriesGrid } from "@/components/sections/IndustriesGrid";
 import { FeaturedProjects } from "@/components/sections/FeaturedProjects";
@@ -27,15 +28,16 @@ export default function HomePage() {
   return (
     <>
       <HomeHero />
-      <TechStackMarquee />
+      <ClientsStrip />
       <CapabilitiesGrid />
       <FeatureSplit />
+      <TrustBand />
       <AcademySection />
-      <FounderSection />
       <IndustriesGrid />
       <FeaturedProjects />
-      <LocalPresence />
       <ProcessTimeline />
+      <LocalPresence />
+      <TechStackMarquee />
       <OfficeLocations />
       <CTASection />
     </>

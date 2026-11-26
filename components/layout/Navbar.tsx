@@ -128,6 +128,7 @@ export function Navbar() {
   // Routes that open with a dark, full-bleed hero get a transparent header.
   const isHome =
     pathname === "/" ||
+    pathname === "/about" ||
     pathname.startsWith("/training") ||
     pathname.startsWith("/locations");
   const [scrolled, setScrolled] = React.useState(false);

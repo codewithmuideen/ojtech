@@ -4,7 +4,6 @@ import Script from "next/script";
 
 import "./globals.css";
 import { siteConfig } from "@/lib/data/site-config";
-import { founder } from "@/lib/data/founder";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Footer } from "@/components/layout/Footer";
 import { ServiceWorkerRegistration } from "@/components/pwa/ServiceWorkerRegistration";
@@ -49,10 +48,8 @@ export const metadata: Metadata = {
     "mobile app development company Nigeria",
     "IT consulting company Nigeria",
     "Olamitobi Technologies",
-    "Muideen Akinroye",
   ],
   category: "technology",
-  creator: founder.name,
   authors: [{ name: siteConfig.name }],
   applicationName: siteConfig.name,
   manifest: "/manifest.webmanifest",
@@ -108,7 +105,6 @@ const structuredData = {
       description: siteConfig.description,
       email: siteConfig.email,
       telephone: telephones[0],
-      founder: { "@id": `${siteConfig.url}/#founder` },
       sameAs,
       areaServed: ["Osogbo", "Osun State", "Ibadan", "Oyo State", "Nigeria"],
       location: siteConfig.offices.map((o) => ({ "@id": `${siteConfig.url}/locations/${o.slug}#business` })),
@@ -132,16 +128,6 @@ const structuredData = {
       parentOrganization: { "@id": `${siteConfig.url}/#organization` },
       sameAs,
     })),
-    {
-      "@type": "Person",
-      "@id": `${siteConfig.url}/#founder`,
-      name: founder.name,
-      alternateName: ["Muideen Akinroye", "Akinroye Muideen Olawale"],
-      jobTitle: founder.role,
-      image: `${siteConfig.url}${founder.photo}`,
-      worksFor: { "@id": `${siteConfig.url}/#organization` },
-      sameAs: Object.values(founder.social),
-    },
     {
       "@type": "WebSite",
       "@id": `${siteConfig.url}/#website`,

@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/motion/Reveal";
 import { RotatingWord } from "@/components/home/RotatingWord";
 import { HeroVideo } from "@/components/home/HeroVideo";
+import { CountUp } from "@/components/motion/CountUp";
 
 export function HomeHero() {
   return (
@@ -100,7 +101,7 @@ export function HomeHero() {
             <div key={stat.label} className="py-8 lg:px-8 lg:first:pl-0">
               <dt className="text-sm text-white/55">{stat.label}</dt>
               <dd className="mt-1 font-display text-4xl font-semibold text-white sm:text-5xl">
-                {stat.value}
+                <CountUp value={stat.value} />
               </dd>
             </div>
           ))}
