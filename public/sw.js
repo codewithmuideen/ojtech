@@ -2,8 +2,8 @@
 // Cache-first for static assets, network-first for page navigations, with
 // an offline fallback page. Deliberately does not cache /api/ responses.
 
-const CACHE_NAME = "olamitobitech-static-v1";
-const OFFLINE_URL = "/offline";
+const CACHE_NAME = "olamitobitech-static-v2";
+const OFFLINE_URL = "/offline/";
 
 const PRECACHE_URLS = [
   OFFLINE_URL,

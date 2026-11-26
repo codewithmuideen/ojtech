@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
   // server-only routes are unsupported in this mode -- see .htaccess for the
   // security headers this used to set via next.config's `headers()`.
   output: "export",
+  // Emit about/index.html instead of about.html so both /about and /about/
+  // (as shared by WhatsApp etc.) resolve on Apache/cPanel.
+  trailingSlash: true,
   turbopack: {
     root: path.resolve(__dirname),
   },

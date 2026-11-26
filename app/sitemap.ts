@@ -76,6 +76,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(post.publishedAt),
   }));
 
+  // Static export uses trailing slashes (about/index.html), so list the
+  // canonical slash form to avoid Google seeing a redirect for every URL.
   return [
     ...staticRoutes,
     ...priorityRoutes,
@@ -84,5 +86,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...projectRoutes,
     ...caseStudyRoutes,
     ...insightRoutes,
-  ];
+  ].map((entry) => ({ ...entry, url: entry.url.endsWith("/") ? entry.url : `${entry.url}/` }));
 }

@@ -1,10 +1,15 @@
+Options -Indexes
+DirectoryIndex index.html index.php
 RewriteEngine On
 
-# Static export uses extensionless URLs (e.g. /about -> /about.html).
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME}\.html -f
-RewriteRule ^(.*)$ $1.html [L]
+# Pages are exported as /page/index.html (Next.js trailingSlash), so both
+# /about and /about/ work: Apache adds the slash and serves index.html.
+
+# Old links from the previous build (/about.html) -> /about/
+RewriteCond %{REQUEST_URI} !^/404\.html$
+RewriteCond %{THE_REQUEST} \s/+([^?\s]+?)\.html[\s?]
+RewriteCond %1 !^index$
+RewriteRule ^ /%1/ [R=301,L]
 
 ErrorDocument 404 /404.html
 
