@@ -130,7 +130,8 @@ export function Navbar() {
     pathname === "/" ||
     pathname === "/about" ||
     pathname.startsWith("/training") ||
-    pathname.startsWith("/locations");
+    pathname.startsWith("/locations") ||
+    pathname.startsWith("/cohort");
   const [scrolled, setScrolled] = React.useState(false);
 
   React.useEffect(() => {

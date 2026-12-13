@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/insights",
     "/careers",
     "/training",
+    "/cohort",
     "/contact",
     "/request-a-quote",
     "/book-consultation",
